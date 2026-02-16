@@ -1,0 +1,14 @@
+playwright 
+pandas 
+reportlab 
+python-dotenv
+openpyxl
+requests
+
+
+# playwright install
+
+# sudo apt-get update
+# python3 -m playwright install-deps
+
+#  python -c "import pandas; import reportlab; from dotenv import load_dotenv; load_dotenv(); print('OK')"
